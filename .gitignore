@@ -31,7 +31,7 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
-.env*
+.env
 
 # vercel
 .vercel
@@ -57,9 +57,9 @@ Desktop.ini
 *.swp
 *.swo
 *~
-.vscode/*
 !.vscode/settings.json
 !.vscode/extensions.json
 
 # design: the original Figma file is large (9 MB) and stays local only
 design/figma/*.fig
+config.bat
