@@ -61,4 +61,3 @@ Desktop.ini
 
 # design: the original Figma file is large (9 MB) and stays local only
 design/figma/*.fig
-config.bat
